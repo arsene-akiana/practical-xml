@@ -1,5 +1,10 @@
 # practical-xml
 
+
+> A hands-on learning repository containing exercises, experiments, and small projects.
+
+## Overview
+
 Exercises and examples in **XML** (eXtensible Markup Language) completed as part of my Software Engineering studies at **CFI-CIRAS** (Brazzaville, Congo).
 
 This repository covers XML structure, validation, transformation, and its practical use in Android development and data interchange.
